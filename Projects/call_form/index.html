@@ -11,6 +11,7 @@
       <form>
         <label for="fullname">Full Name</label>
         <input
+        required
           type="text"
           id="fullname"
           name="fullname"
@@ -19,6 +20,7 @@
 
         <label for="hometown">Home Town</label>
         <input
+        required
           type="text"
           id="hometown"
           name="hometown"
@@ -27,6 +29,7 @@
 
         <label for="purpose">Purpose</label>
         <textarea
+        required
           id="purpose"
           name="purpose"
           rows="3"
@@ -35,6 +38,7 @@
 
         <label for="imageurl">Image URL</label>
         <input
+        required
           type="text"
           id="imageurl"
           name="imageurl"
@@ -44,6 +48,7 @@
         <label>Category</label>
         <div class="radio-group">
           <input
+          required
             type="radio"
             id="important"
             name="category"
@@ -52,6 +57,7 @@
           <label for="important">Important</label>
 
           <input
+          required
             type="radio"
             id="emergency"
             name="category"
@@ -67,7 +73,7 @@
         </div>
 
         <div class="buttons">
-          <button type="reset" class="close-btn">Close</button>
+          <button type="button" class="close-btn" id="closeBtn">Close</button>
           <button type="submit" class="create-btn">Create Note</button>
         </div>
       </form>
@@ -76,7 +82,7 @@
     <div class="card">
       <!-- Side Controls -->
       <div class="side-controls">
-        <button class="add-note">+</button>
+        <button id="addNote">+</button>
         <button>↑</button>
         <button>↓</button>
       </div>
