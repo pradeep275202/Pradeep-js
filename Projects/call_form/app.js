@@ -36,6 +36,7 @@ function saveTolocalSTorage(obj) {
           oldTasks = JSON.parse(oldTasks)
           oldTasks.push(obj)
           localStorage.setItem("task",JSON.stringify(oldTasks))
+
   }
 }
 
