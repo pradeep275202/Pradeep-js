@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Add User UI</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <form class="form-container">
+      <h2>Add User</h2>
+      <input id="name" type="text" placeholder="Name" />
+      <input id="role" type="text" placeholder="Role" />
+      <textarea id="bio" rows="3" placeholder="Bio"></textarea>
+      <input id="url" type="text" placeholder="Photo URL" />
+      <button>Submit</button>
+    </form>
+
+    <div class="user-cards">
+      <div class="user-card">
+        <img
+          src="https://randomuser.me/api/portraits/men/32.jpg"
+          alt="John Doe"
+        />
+        <h3>John Doe</h3>
+        <p>Frontend Developer</p>
+        <p>Loves building beautiful UIs and learning new technologies.</p>
+      </div>
+
+      <div class="user-card">
+        <img
+          src="https://randomuser.me/api/portraits/women/44.jpg"
+          alt="Jane Smith"
+        />
+        <h3>Jane Smith</h3>
+        <p>Backend Engineer</p>
+        <p>Enjoys solving complex problems and optimizing APIs.</p>
+      </div>
+
+      <div class="user-card">
+        <img
+          src="https://randomuser.me/api/portraits/men/45.jpg"
+          alt="Alex Lee"
+        />
+        <h3>Alex Lee</h3>
+        <p>UI/UX Designer</p>
+        <p>Passionate about user experience and clean design.</p>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
