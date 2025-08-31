@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Simple Note Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="form-container">
+      <h2>Create Note</h2>
+      <form>
+        <label for="fullname">Full Name</label>
+        <input
+        required
+          type="text"
+          id="fullname"
+          name="fullname"
+          placeholder="Enter full name"
+        />
+
+        <label for="hometown">Home Town</label>
+        <input
+        required
+          type="text"
+          id="hometown"
+          name="hometown"
+          placeholder="Enter home town"
+        />
+
+        <label for="purpose">Purpose</label>
+        <textarea
+        required
+          id="purpose"
+          name="purpose"
+          rows="3"
+          placeholder="Write purpose..."
+        ></textarea>
+
+        <label for="imageurl">Image URL</label>
+        <input
+        required
+          type="text"
+          id="imageurl"
+          name="imageurl"
+          placeholder="Paste image link"
+        />
+
+        <label>Category</label>
+        <div class="radio-group">
+          <input
+          required
+            type="radio"
+            id="important"
+            name="category"
+            value="Important"
+          />
+          <label for="important">Important</label>
+
+          <input
+          required
+            type="radio"
+            id="emergency"
+            name="category"
+            value="Emergency"
+          />
+          <label for="emergency">Emergency</label>
+
+          <input type="radio" id="urgent" name="category" value="Urgent" />
+          <label for="urgent">Urgent</label>
+
+          <input type="radio" id="norush" name="category" value="No Rush" />
+          <label for="norush">No Rush</label>
+        </div>
+
+        <div class="buttons">
+          <button type="button" class="close-btn" id="closeBtn">Close</button>
+          <button type="submit" class="create-btn">Create Note</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="card">
+      <!-- Side Controls -->
+      <div class="side-controls">
+        <button id="addNote">+</button>
+        <button>↑</button>
+        <button>↓</button>
+      </div>
+
+      <!-- Profile Image -->
+      <div class="profile-img">
+        <img
+          src="https://via.placeholder.com/40"
+          alt="Profile"
+          style="border-radius: 50%"
+        />
+      </div>
+
+      <!-- Name -->
+      <div class="name">Fatima Uma</div>
+
+      <!-- Info -->
+      <div class="info">
+        <span>Home town</span>
+        <span>Singapore</span>
+      </div>
+      <div class="info">
+        <span>Bookings</span>
+        <span>3 times</span>
+      </div>
+
+      <!-- Buttons -->
+      <div class="buttons">
+        <button class="btn call">Call</button>
+        <button class="btn message">Message</button>
+      </div>
+
+      <!-- Side Color Dots -->
+      <div class="color-dots">
+        <div class="dot black"></div>
+        <div class="dot purple"></div>
+        <div class="dot brown"></div>
+        <div class="dot teal"></div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
